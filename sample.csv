@@ -1,0 +1,51 @@
+company_name,domain,vendor_a,vendor_b,region,domain_authority,hosting_platform,open_jobs,source
+HackerOne,hackerone.com,Anthropic,Stripe,United States,69,Cloudflare,0,https://www.hackerone.com/terms/subprocessors
+Redis,redis.io,Anthropic,Stripe,United States,68,Cloudflare,0,https://redis.io/legal/subprocessors/
+Ahrefs,ahrefs.com,Anthropic,Stripe,United States,65,Cloudflare,0,https://ahrefs.com/legal/subprocessors-list
+Perplexity AI,perplexity.ai,Anthropic,Stripe,United States,65,Cloudflare,0,https://trust.perplexity.ai/subprocessors
+Zoom,zoom.com,Anthropic,Stripe,United States,65,Apache,0,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+ClickUp,clickup.com,Anthropic,Stripe,United States,64,Amazon CloudFront,0,https://clickup.com/terms/dpa/subprocessors
+LangChain,langchain.com,Anthropic,Stripe,United States,64,Vercel,0,https://trust.langchain.com/subprocessors
+Flipsnack,flipsnack.com,Anthropic,Stripe,United States,63,Flipsnackserver,0,https://legal.flipsnack.com/flipsnack-sub-processors
+Hemingwayapp,hemingwayapp.com,Anthropic,Stripe,United States,62,Cloudflare,0,https://hemingwayapp.com/legal/subprocessor-list
+Hackerrank,hackerrank.com,Anthropic,Stripe,Netherlands,61,Nginx,0,https://appetize.hackerrank.com/subprocessors
+Luma,luma.com,Anthropic,Stripe,United States,61,Cloudflare,0,https://luma.com/subprocessors
+ElevenLabs,elevenlabs.io,Anthropic,Stripe,India,60,Nginx,0,https://compliance.elevenlabs.io/subprocessors
+Graphql,graphql.org,Anthropic,Stripe,United States,60,Vercel,0,https://lists.foundation.graphql.org/static/subprocessors
+Xero,xero.com,Anthropic,Stripe,,60,Amazon S3,0,https://www.xero.com/ca/legal/xero-subprocessors/
+BrowserStack,browserstack.com,Anthropic,Stripe,Ireland,59,Cloudflare,0,https://www.browserstack.com/sub-processors
+Hubstaff,hubstaff.com,Anthropic,Stripe,United States,59,Cloudflare,0,https://trust.hubstaff.com/subprocessors
+Balsamiq,balsamiq.com,Anthropic,Stripe,United States,58,Amazon S3,0,https://balsamiq.com/legal/subprocessors/
+CodeSignal,codesignal.com,Anthropic,Stripe,United States,58,Vercel,0,https://trust.codesignal.com/subprocessors
+Descript,descript.com,Anthropic,Stripe,United States,58,Nginx,0,https://www.descript.com/subprocessors
+Otter.ai,otter.ai,Anthropic,Stripe,United States,58,Cloudflare,0,https://otter.ai/subprocessors
+Replit,replit.com,Anthropic,Stripe,United States,58,Cloudflare,0,https://replit.com/subprocessors
+Snyk,snyk.io,Anthropic,Stripe,Australia,58,Vercel,0,https://snyk.io/policies/subprocessors/
+Veed,veed.io,Anthropic,Stripe,United Kingdom,58,Cloudflare,0,https://trust.veed.io/subprocessors
+Deepgram,deepgram.com,Anthropic,Stripe,,57,Netlify,0,https://deepgram.com/privacy/subprocessors
+Expensify,expensify.com,Anthropic,Stripe,United States,57,Cloudflare,0,https://trust.expensify.com/subprocessors
+Openjsf,openjsf.org,Anthropic,Stripe,United States,57,Vercel,0,https://lists.openjsf.org/static/subprocessors
+Writesonic,writesonic.com,Anthropic,Stripe,United States,57,Cloudflare,0,https://writesonic.com/legal/dpa
+You.com,you.com,Anthropic,Stripe,United States,57,Cloudflare,0,https://trust.you.com/subprocessors
+Cal.com,cal.com,Anthropic,Stripe,United States,56,Cloudflare,0,https://trust.cal.com/subprocessors
+Getharvest,getharvest.com,Anthropic,Stripe,,56,Cloudflare,0,https://www.getharvest.com/privacy-policy/subprocessors
+ZeroBounce,zerobounce.net,Anthropic,Stripe,United States,56,Cloudflare,0,https://www.zerobounce.net/docs/about-zerobounce/subprocessors-and-service-providers
+Elementor,elementor.com,Anthropic,Stripe,,55,Cloudflare,0,https://elementor.com/terms/sub-processors-list/
+Fly,fly.io,Anthropic,Stripe,United States,55,Nginx,0,https://fly.io/legal/sub-processors/
+Glideapps,glideapps.com,Anthropic,Stripe,,55,Nginx,0,https://www.glideapps.com/legal/subprocessors
+Jasper,jasper.ai,Anthropic,Stripe,United States,55,Vercel,0,https://www.jasper.ai/legal/sub-processors
+Jobber,getjobber.com,Anthropic,Stripe,United States,55,Cloudflare,0,https://www.getjobber.com/subprocessors/
+krisp.ai,krisp.ai,Anthropic,Stripe,United States,55,Cloudflare,0,https://trust.krisp.ai/subprocessors
+Opensearch,opensearch.org,Anthropic,Stripe,United States,55,Amazon S3,0,https://lists.opensearch.org/static/subprocessors
+Podium,podium.com,Anthropic,Stripe,,55,Cloudflare,0,https://trust.podium.com/subprocessors
+Crisp,crisp.chat,Anthropic,Stripe,United States,54,Cloudflare,0,https://crisp.chat/en/sub-processors/
+Flywire,flywire.com,Anthropic,Stripe,United States,54,Cloudflare,0,https://www.flywire.com/legal/sub-processors
+Getambassador,getambassador.com,Anthropic,Stripe,United States,54,Cloudflare,0,https://trust.getambassador.com/subprocessors
+Givebutter,givebutter.com,Anthropic,Stripe,,54,Cloudflare,0,https://trust.givebutter.com/subprocessors
+Posit,posit.co,Anthropic,Stripe,United States,53,Nginx,0,https://trust.posit.co/subprocessors
+Time Doctor,timedoctor.com,Anthropic,Stripe,,53,Nginx,0,https://www.timedoctor.com/subprocessors
+Vendasta,vendasta.com,Anthropic,Stripe,United States,53,Website Pro,0,https://trust.vendasta.com/subprocessors
+Whimsical,whimsical.com,Anthropic,Stripe,United States,53,Cloudflare,0,https://whimsical.com/terms/privacy/sub-processors
+WildApricot,wildapricot.com,Anthropic,Stripe,United States,53,Cloudflare,0,https://www.wildapricot.com/subprocessors
+Excalidraw,excalidraw.com,Anthropic,Stripe,,52,Vercel,0,https://trust.excalidraw.com/subprocessors
+Fillout,fillout.com,Anthropic,Stripe,United States,52,Cloudflare,0,https://www.fillout.com/help/subprocessors
